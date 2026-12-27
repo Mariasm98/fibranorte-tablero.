@@ -1,0 +1,16 @@
+﻿Escenario,Zona,Demanda,Cuadrillas propias,Cuadrillas externas,Capacidad total,Capacidad sobrante,Visitas no atendidas
+P80 original,Bucaramanga Norte,301,15,0,300,0,1
+P80 original,Bucaramanga Sur,272,9,4,260,0,12
+P80 original,Floridablanca,265,13,0,260,0,5
+P80 original,Girón,268,12,1,260,0,8
+P80 original,Piedecuesta,216,11,0,220,4,0
+Random Forest base,Bucaramanga Norte,302,15,0,300,0,2
+Random Forest base,Bucaramanga Sur,271,9,4,260,0,11
+Random Forest base,Floridablanca,271,13,0,260,0,11
+Random Forest base,Girón,274,12,1,260,0,14
+Random Forest base,Piedecuesta,223,11,0,220,0,3
+Random Forest conservador,Bucaramanga Norte,317,16,0,320,3,0
+Random Forest conservador,Bucaramanga Sur,289,10,4,280,0,9
+Random Forest conservador,Floridablanca,283,14,0,280,0,3
+Random Forest conservador,Girón,291,10,4,280,0,11
+Random Forest conservador,Piedecuesta,241,10,2,240,0,1
